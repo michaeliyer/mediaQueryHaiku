@@ -26626,6 +26626,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "SAUCE", 
+        gameDate: "12/1/26",
+        myScore: 2,
+        wordNumber: 1991,
+        guess_1: "CLEAT",
+        guess_2: "SAUCE",
+        guess_3: null,
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26645,7 +26656,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("November 30, 2026: Trump sux dykk000000000! WORTH")
+console.log("December 1, 2026: Trump sux dykk000000000! SAUCE")
 
 console.log(wordleWords)
 
