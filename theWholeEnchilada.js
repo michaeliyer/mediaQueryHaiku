@@ -26681,7 +26681,7 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
-      { word: "RALLLY", 
+      { word: "RALLY", 
         gameDate: "12/6/26",
         myScore: 3,
         wordNumber: 1996,
