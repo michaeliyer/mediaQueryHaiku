@@ -1485,7 +1485,8 @@ export const combinedWords = [
     'MUDDY', 'MULCH', 'MUMMY', 'MUNCH', 'MURAL', 'MURKY', 'MUSHY', 'MUSIC', 'MUSKY', 'MUSTY',
     'MYRRH', 'NACHO', 'NADIR', 'NAIVE', 'NANNY', 'NASAL', 'NASTY', 'NATAL', 'NAVAL', 'NAVEL', 
     'NEEDY',
-    'NEIGH', 'NERDY', 'NERVE', 'NERVY', 'NEVER', 'NEWER', 'NEWLY', 'NICER', 'NICHE', 'NIECE',
+    'NEIGH', 'NERDY', 'NERVE', 'NERVY', 'NEVER', 'NEWER', 'NEWLY', 'NEXUS', 'NICER', 'NICHE', 
+    'NIECE',
     'NIFTY', 'NIGHT', 'NINJA', 'NINNY', 'NINTH', 'NOBLE', 'NOBLY', 'NOISE', 'NOISY', 'NOMAD', 
     'NOOSE',
     'NORTH', 'NOSEY', 'NOTCH', 'NOVEL', 'NUDGE', 'NURSE', 'NUTTY', 'NYLON', 'NYMPH', 'OAKEN',
@@ -2633,7 +2634,7 @@ export const dailyWordsLarge = [
     'NEPIT', 'NERAL', 'NERDS', 'NERDY', 'NERKA', 'NERKS', 'NEROL', 'NERTS', 'NERTZ', 'NERVE',
     'NERVY', 'NESTS', 'NETES', 'NETOP', 'NETTS', 'NETTY', 'NEUKS', 'NEUME', 'NEUMS', 'NEVEL',
     'NEVER', 'NEVES', 'NEVUS', 'NEWBS', 'NEWED', 'NEWEL', 'NEWER', 'NEWIE', 'NEWSY',
-    'NEWTS', 'NEXTS', 'NEXUS',
+    'NEWTS', 'NEXTS', 
     'NGAIO', 'NGANA', 'NGATI', 'NGOMA', 'NGWEE', 'NICAD', 'NICER', 'NICHE', 'NICHT', 'NICKS',
     'NICOL', 'NIDAL', 'NIDED', 'NIDES', 'NIDOR', 'NIDUS', 'NIEFS', 'NIEVE', 'NIFES',
     'NIFFS', 'NIFFY', 'NIGHS', 'NIGHT', 'NIHIL', 'NIKAB', 'NIKAH', 'NIKAU', 'NILLS',
@@ -26837,6 +26838,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "NEXUS",  
+        gameDate: "12/20/26",
+        myScore: 3,
+        wordNumber: 2010,
+        guess_1: "CLEAT",
+        guess_2: "NOSEY",
+        guess_3: "NEXUS",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26856,7 +26868,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 19, 2026: Trump sux dykk000000000! STUCK")
+console.log("December 20, 2026: Trump sux dykk000000000! NEXUS")
 
 console.log(wordleWords)
 
