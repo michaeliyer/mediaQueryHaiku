@@ -1,6 +1,6 @@
  
 export const fixedWordsLarge = [
-    'QQQQQ', 'ZZZZZ', 'JJJJJ', 'QQZZJ', 'KKKJJ', 'JQQZZ', 'JZZQQ', 'QQJZZ', 'ZZJQQ', 'QQJZX',   
+    'QQQQQ', 'ZZZZZ', 'JJJJJ', 'QQZZJ', 'KKKJJ', 'JQQZZ', 'JZZQQ', 'QQJZZ', 'ZZJQQ', 'QQJZX',  
     'AAHED', 'AALII', 'AARGH', 'AARTI', 'ABACA', 'ABACI', 'ABACK', 'ABACS', 'ABAFT', 'ABAKA',
     'ABAMP', 'ABAND', 'ABASE', 'ABASH', 'ABASK', 'ABATE', 'ABAYA', 'ABBAS', 'ABBED', 'ABBES',
     'ABBEY', 'ABBOT', 'ABCEE', 'ABEAM', 'ABEAR', 'ABELE', 'ABERS', 'ABETS', 'ABHOR', 'ABIDE',
@@ -1375,7 +1375,8 @@ export const combinedWords = [
     'CLOSE', 'CLOTH', 'CLOUD', 'CLOUT', 'CLOVE', 'CLOWN', 'CLUCK', 'CLUED', 'CLUMP', 'CLUNG',
     'CLUNK',
     'COACH', 'COAST', 'COBRA', 'COCOA', 'COLON', 'COLOR', 'COMET', 'COMFY', 'COMIC', 'COMMA',
-    'CONCH', 'CONDO', 'CONIC', 'COPSE', 'CORAL', 'CORER', 'CORNY', 'COUCH', 'COUGH', 'COULD',
+    'CONCH', 'CONDO', 'CONIC', 'COPSE', 'CORAL', 'CORER', 'CORNY', 'CORPS', 'COUCH', 'COUGH', 
+    'COULD',
     'COUNT', 'COUPE', 'COURT', 'COVEN', 'COVER', 'COVET', 'COVEY', 'COWER', 'COYLY', 'CRACK',
     'CRAFT', 'CRAMP', 'CRANE', 'CRANK', 'CRASH', 'CRASS', 'CRATE', 'CRAVE', 'CRAWL', 'CRAZE',
     'CRAZY', 'CREAK', 'CREAM', 'CREDO', 'CREED', 'CREEK', 'CREEP', 'CREME', 'CREPE', 'CREPT',
@@ -2113,7 +2114,7 @@ export const dailyWordsLarge = [
     'COPAL', 'COPAY', 'COPED', 'COPEN', 'COPER', 'COPES', 'COPPY', 'COPRA', 'COPSY',
     'COQUI', 'CORAL', 'CORAM', 'CORBE', 'CORBY', 'CORDS', 'CORED', 'CORER', 'CORES', 'COREY',
     'CORGI', 'CORIA', 'CORKS', 'CORKY', 'CORMS', 'CORNI', 'CORNO', 'CORNS', 'CORNU', 'CORNY',
-    'CORPS', 'CORSE', 'CORSO', 'COSEC', 'COSED', 'COSES', 'COSET', 'COSEY', 'COSIE', 'COSTA',
+    'CORSE', 'CORSO', 'COSEC', 'COSED', 'COSES', 'COSET', 'COSEY', 'COSIE', 'COSTA',
     'COSTE', 'COSTS', 'COTAN', 'COTED', 'COTES', 'COTHS', 'COTTA', 'COTTS', 'COUDE',
     'COUGH', 'COULD', 'COUNT', 'COUPE', 'COUPS', 'COURB', 'COURD', 'COURE', 'COURS', 'COURT',
     'COUTA', 'COUTH', 'COVED', 'COVEN', 'COVER', 'COVES', 'COVET', 'COVEY', 'COVIN', 'COWAL',
@@ -26980,6 +26981,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "CORPS",  
+        gameDate: "1/2/27",
+        myScore: 6,
+        wordNumber: 2023,
+        guess_1: "CLEAT",
+        guess_2: "COUGH",
+        guess_3: "COMIC",
+        guess_4: "CONVO",
+        guess_5: "CORKY",
+        guess_6: "CORPS",
+      },
 
 
 
@@ -27000,7 +27012,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("January 1, 2027: Trump sux dykk000000000! LYRIC")
+console.log("January 2, 2027: Trump sux dykk000000000! CORPS")
 
 console.log(wordleWords)
 
